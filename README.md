@@ -23,7 +23,7 @@ Data Analytics | Technology | Software Development
 
 Soy profesional con experiencia en **análisis de datos, logística, operaciones y mejora continua de procesos**.
 
-Actualmente curso la carrera de **Analista de Sistemas en ORT Argentina**, con el título intermedio de **Analista Programadora próximo a obtenerse**, contando con un único examen final pendiente.
+Actualmente curso la carrera de **Analista de Sistemas en ORT Argentina**, con el título intermedio de **Analista Programadora próximo a obtenerse**.
 
 Me interesa integrar mi experiencia profesional con mis conocimientos en desarrollo de software, análisis de datos y automatización de procesos.
 
@@ -106,7 +106,6 @@ Estos proyectos reflejan mi aprendizaje, mis conocimientos técnicos y mi inter�
 
 - Título intermedio próximo a obtenerse.
 - Cursada correspondiente al título intermedio completa.
-- Un único examen final pendiente.
 
 🎓 **Analista de Sistemas**
 
